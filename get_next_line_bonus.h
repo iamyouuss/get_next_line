@@ -17,10 +17,8 @@
 #  define BUFFER_SIZE 10
 # endif
 
-# include <fcntl.h>
 # include <unistd.h>
 # include <stdlib.h>
-# include <stdint.h>
 
 char	*get_next_line(int fd);
 char	*add_to_line(char *s1, char *s2);
